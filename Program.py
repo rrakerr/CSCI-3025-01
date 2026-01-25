@@ -1,5 +1,0 @@
-print("Hello my name is Bailey and I am learning Python")
-number1 = int(input("Enter a number to be added and multiplied: "))
-number2 = int(input("Enter a number to be added and multiplide by the first number: "))
-print("The sum of the two numbers is " + str(number1 + number2))
-print("The product of the two numbers is " + str(number1 * number2))
